@@ -1,16 +1,18 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>早泥玛的主页</title>
-<link rel="shortcut icon" href="/MyWeb/tubiao.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="/MyWeb/tubiao.ico" type="image/x-icon">
   <!-- 引入Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- 引入Font Awesome -->
   <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
   <!-- 引入Google字体 -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+    rel="stylesheet">
 
   <!-- 配置Tailwind（仅保留黑白灰配色） -->
   <script>
@@ -131,422 +133,466 @@
 </head>
 
 <body class="bg-light text-dark font-inter">
-<!-- 导航栏 -->
-<header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-dark shadow-md">
-  <div class="container mx-auto px-4 py-4 flex justify-between items-center">
-    <a href="#hero" class="text-2xl font-bold text-white text-shadow flex items-center">
-      <span class="mr-2"><i class="fa fa-user-circle-o"></i></span>
-      <span>早泥玛的主页</span>
-    </a>
-
-    <!-- 桌面导航 -->
-    <nav class="hidden md:flex space-x-8">
-      <a href="#hero" class="text-white hover:text-gray-200 transition-custom">首页</a>
-      <a href="#about" class="text-white hover:text-gray-200 transition-custom">关于我</a>
-      <a href="#projects" class="text-white hover:text-gray-200 transition-custom">作品</a>
-      <a href="#contact" class="text-white hover:text-gray-200 transition-custom">联系我</a>
-    </nav>
-
-    <!-- 移动端菜单按钮 -->
-    <button id="menu-toggle" class="md:hidden text-white text-2xl">
-      <i class="fa fa-bars"></i>
-    </button>
-  </div>
-
-  <!-- 移动端导航菜单 -->
-  <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg absolute w-full">
-    <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
-      <a href="#hero" class="text-gray-800 hover:text-gray-900 transition-custom py-2">首页</a>
-      <a href="#about" class="text-gray-800 hover:text-gray-900 transition-custom py-2">关于我</a>
-      <a href="#projects" class="text-gray-800 hover:text-gray-900 transition-custom py-2">作品</a>
-      <a href="#contact" class="text-gray-800 hover:text-gray-900 transition-custom py-2">联系我</a>
-    </div>
-  </div>
-</header>
-
-<!-- 英雄区域 -->
-<section id="hero" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-dark to-gray-800 text-white relative overflow-hidden">
-  <!-- 粒子背景 -->
-  <div id="particles-js"></div>
-
-  <!-- 背景装饰 -->
-  <div class="absolute inset-0 overflow-hidden">
-    <div class="absolute -top-40 -right-40 w-80 h-80 bg-gray-700/20 rounded-full blur-3xl animate-pulse"></div>
-    <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-gray-600/20 rounded-full blur-3xl animate-pulse"></div>
-  </div>
-
-  <div class="container mx-auto px-4 z-10 text-center">
-    <div class="fade-in visible">
-      <!-- 头像 -->
-      <img src="/MyWeb/af83945e30d8276933608cbed914aabf23bf0500(1).jpg" alt="个人头像" class="w-40 h-40 rounded-full mx-auto border-4 border-gray-300 mb-6 shadow-lg">
-      <h1 class="text-[clamp(2.5rem,5vw,4rem)] font-bold mb-4 leading-tight">
-        我是 <span class="text-gray-200">早泥玛</span>
-      </h1>
-      <p class="text-[clamp(1.2rem,3vw,1.8rem)] text-gray-300 mb-8 max-w-2xl mx-auto">编程爱好者</p>
-      <!-- 按钮 -->
-      <div class="flex flex-wrap justify-center gap-4 mb-12">
-        <a href="#projects" class="bg-gray-800 hover:bg-gray-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-custom">
-          查看我的作品
-        </a>
-        <a href="#contact" class="bg-transparent border-2 border-white hover:border-gray-300 hover:text-gray-200 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-custom">
-          联系我
-        </a>
-      </div>
-
-      <!-- 社交媒体链接 -->
-      <div class="flex justify-center space-x-6">
-        <a href="https://github.com/znm2500" target="_blank" rel="noopener" class="text-white hover:text-gray-300 text-2xl transition-custom" title="GitHub">
-          <i class="fa fa-github"></i>
-        </a>
-        <a href="https://space.bilibili.com/405694829?spm_id_from=333.1007.0.0" target="_blank" rel="noopener" class="text-white hover:text-gray-300 transition-custom flex items-center justify-center" title="Bilibili">
-          <img src="/MyWeb/白.png" alt="Bilibili图标" class="w-6 h-6 object-contain bilibili-icon-img">
-        </a>
-      </div>
-    </div>
-
-    <!-- 向下滚动指示 -->
-    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
-      <a href="#about" class="text-white text-2xl">
-        <i class="fa fa-chevron-down"></i>
+  <!-- 导航栏 -->
+  <header id="navbar" class="fixed w-full z-50 transition-all duration-300 bg-dark shadow-md">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="#hero" class="text-2xl font-bold text-white text-shadow flex items-center">
+        <span class="mr-2"><i class="fa fa-user-circle-o"></i></span>
+        <span>早泥玛的主页</span>
       </a>
-    </div>
-  </div>
-</section>
 
-<!-- 关于我 -->
-<section id="about" class="py-20 bg-white">
-  <div class="container mx-auto px-4">
-    <div class="text-center mb-16 fade-in visible">
-      <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4 text-gray-900">关于我</h2>
+      <!-- 桌面导航 -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#hero" class="text-white hover:text-gray-200 transition-custom">首页</a>
+        <a href="#about" class="text-white hover:text-gray-200 transition-custom">关于我</a>
+        <a href="#projects" class="text-white hover:text-gray-200 transition-custom">作品</a>
+        <a href="#contact" class="text-white hover:text-gray-200 transition-custom">联系我</a>
+      </nav>
+
+      <!-- 移动端菜单按钮 -->
+      <button id="menu-toggle" class="md:hidden text-white text-2xl">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- 移动端导航菜单 -->
+    <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg absolute w-full">
+      <div class="container mx-auto px-4 py-4 flex flex-col space-y-4">
+        <a href="#hero" class="text-gray-800 hover:text-gray-900 transition-custom py-2">首页</a>
+        <a href="#about" class="text-gray-800 hover:text-gray-900 transition-custom py-2">关于我</a>
+        <a href="#projects" class="text-gray-800 hover:text-gray-900 transition-custom py-2">作品</a>
+        <a href="#contact" class="text-gray-800 hover:text-gray-900 transition-custom py-2">联系我</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 英雄区域 -->
+  <section id="hero"
+    class="min-h-screen flex items-center justify-center bg-gradient-to-br from-dark to-gray-800 text-white relative overflow-hidden">
+    <!-- 粒子背景 -->
+    <div id="particles-js"></div>
+
+    <!-- 背景装饰 -->
+    <div class="absolute inset-0 overflow-hidden">
+      <div class="absolute -top-40 -right-40 w-80 h-80 bg-gray-700/20 rounded-full blur-3xl animate-pulse"></div>
+      <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-gray-600/20 rounded-full blur-3xl animate-pulse"></div>
+    </div>
+
+    <div class="container mx-auto px-4 z-10 text-center">
+      <div class="fade-in visible">
+        <!-- 头像 -->
+        <img src="/MyWeb/af83945e30d8276933608cbed914aabf23bf0500(1).jpg" alt="个人头像"
+          class="w-40 h-40 rounded-full mx-auto border-4 border-gray-300 mb-6 shadow-lg">
+        <h1 class="text-[clamp(2.5rem,5vw,4rem)] font-bold mb-4 leading-tight">
+          我是 <span class="text-gray-200">早泥玛</span>
+        </h1>
+        <p class="text-[clamp(1.2rem,3vw,1.8rem)] text-gray-300 mb-8 max-w-2xl mx-auto">编程爱好者</p>
+        <!-- 按钮 -->
+        <div class="flex flex-wrap justify-center gap-4 mb-12">
+          <a href="#projects"
+            class="bg-gray-800 hover:bg-gray-700 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-custom">
+            查看我的作品
+          </a>
+          <a href="#contact"
+            class="bg-transparent border-2 border-white hover:border-gray-300 hover:text-gray-200 text-white font-medium px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-custom">
+            联系我
+          </a>
+        </div>
+
+        <!-- 社交媒体链接 -->
+        <div class="flex justify-center space-x-6">
+          <a href="https://github.com/znm2500" target="_blank" rel="noopener"
+            class="text-white hover:text-gray-300 text-2xl transition-custom" title="GitHub">
+            <i class="fa fa-github"></i>
+          </a>
+          <a href="https://space.bilibili.com/405694829?spm_id_from=333.1007.0.0" target="_blank" rel="noopener"
+            class="text-white hover:text-gray-300 transition-custom flex items-center justify-center" title="Bilibili">
+            <img src="/MyWeb/白.png" alt="Bilibili图标" class="w-6 h-6 object-contain bilibili-icon-img">
+          </a>
+        </div>
+      </div>
+
+      <!-- 向下滚动指示 -->
+      <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+        <a href="#about" class="text-white text-2xl">
+          <i class="fa fa-chevron-down"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我 -->
+  <section id="about" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <div class="text-center mb-16 fade-in visible">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold mb-4 text-gray-900">关于我</h2>
+        <div class="w-20 h-1 bg-gray-800 mx-auto"></div>
+      </div>
+
+      <div class="flex flex-col md:flex-row items-center gap-12">
+        <!-- 照片 -->
+        <div class="md:w-1/2 fade-in visible">
+          <img src="/MyWeb/qoqddsp53ozl3b3veqinuz8ci9exqw4.jpg" alt="个人照片"
+            class="rounded-xl shadow-xl w-full max-w-lg mx-auto transform hover:scale-[1.02] transition-custom">
+        </div>
+
+        <div class="md:w-1/2 fade-in visible">
+          <h3 class="text-2xl font-semibold mb-4 text-gray-900">你好，我是早泥玛</h3>
+          <p class="text-gray-700 mb-6 leading-relaxed">
+            头像来自于《公主连结Re:Dive》中的角色莉玛（尽管本人已经很久没有接触这个圈子了）名字是因为自己之前的头像是羊驼，于是把草改成了早。</p>
+          <p class="text-gray-700 mb-6 leading-relaxed">本人已在疣体圈摸爬滚打六余年，也因此踏入编程领域。有时会设计工具帮助游戏开发</p>
+          <p class="text-gray-700 mb-8 leading-relaxed">
+            除了编程和设计，我还喜欢在GitHub分享代码和在Bilibili发布技术教程，欢迎关注我的频道。
+          </p>
+
+          <!-- 链接和按钮 -->
+          <div class="flex flex-wrap gap-4">
+            <a href="#contact"
+              class="inline-flex items-center text-gray-800 hover:text-gray-900 font-medium transition-custom">
+              <span>联系我</span>
+              <i class="fa fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品展示部分 -->
+  <section id="projects" class="py-20 bg-light">
+    <div class="container mx-auto px-6">
+      <div class="text-center mb-16 fade-in visible">
+        <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-dark mb-4">我的作品</h2>
+        <div class="w-20 h-1 bg-dark mx-auto"></div>
+        <p class="mt-6 text-gray-600 max-w-2xl mx-auto">精选的一些项目作品，展示我的技能和创造力</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- 作品1 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-xl transition-custom fade-in visible">
+          <div class="h-60 overflow-hidden">
+            <img src="/MyWeb/7e4f69e2ac9f7a48a9da77968b674ddabf975624.jpg" alt="作品展示图1"
+              class="w-full h-full object-cover transition-custom hover:scale-105">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">UNDERTALE Engine Ultra</h3>
+            <p class="text-gray-600 mb-4">基于GameMaker Studio开发的模板UNDERTALE Engine，功能强大完善，助于新手快速开发出优质游戏</p>
+            <a href="https://github.com/znm2500/Undertale-Engine-Ultra" target="_blank" rel="noopener"
+              class="inline-flex items-center text-dark font-medium hover:text-gray-900 transition-custom">
+              查看详情 <i class="fa fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 作品2 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-xl transition-custom fade-in visible">
+          <div class="h-60 overflow-hidden">
+            <img src="/MyWeb/bb6891a377144e1aa8df510896adefa9.webp" alt="作品展示图2"
+              class="w-full h-full object-cover transition-custom hover:scale-105">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">学生积分管理系统</h3>
+            <p class="text-gray-600 mb-4">使用WPF框架，简单地进行学生积分的批量修改与整理</p>
+            <a href="https://github.com/znm2500/Students-Score-System" target="_blank" rel="noopener"
+              class="inline-flex items-center text-dark font-medium hover:text-gray-900 transition-custom">
+              查看详情 <i class="fa fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 作品3 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-xl transition-custom fade-in visible">
+          <div class="h-60 overflow-hidden">
+            <img src="/MyWeb/52213c91a5d443a0af1af7430b4b9325~tplv-a9rns2rl98-image.jpg" alt="作品展示图3"
+              class="w-full h-full object-cover transition-custom hover:scale-105">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">Aspose For Java破解</h3>
+            <p class="text-gray-600 mb-4">一款强大的Java API，解除水印限制，方便快捷批量修改文档</p>
+            <a href="https://github.com/znm2500/Aspose_Crack" target="_blank" rel="noopener"
+              class="inline-flex items-center text-dark font-medium hover:text-gray-900 transition-custom">
+              查看详情 <i class="fa fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- 新增作品4 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-xl transition-custom fade-in visible">
+          <div class="h-60 overflow-hidden">
+            <img src="/MyWeb/ad32a4e50543d81a575d71077ef5ca5934f800e1.jpg" alt="作品展示图4"
+              class="w-full h-full object-cover transition-custom hover:scale-105">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">ShaderToy To GameMaker</h3>
+            <p class="text-gray-600 mb-4">只需将Shader代码导入软件即可一键生成包导入GameMaker</p>
+            <a href="https://znm2500.github.io/Shadertoy-To-GameMaker/" target="_blank" rel="noopener"
+              class="inline-flex items-center text-dark font-medium hover:text-gray-900 transition-custom">
+              查看详情 <i class="fa fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+        <!-- 新增作品5 -->
+        <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-xl transition-custom fade-in visible">
+          <div class="h-60 overflow-hidden">
+            <img src="/MyWeb/798682.png" alt="作品展示图4"
+              class="w-full h-full object-cover transition-custom hover:scale-105">
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">AU Launcher</h3>
+            <p class="text-gray-600 mb-4">一款用于启动和管理传说之下/三角符文同人作品的工具，支持远程下载，作品导出，上传申请提交</p>
+            <a href="https://github.com/znm2500/AU-Launcher" target="_blank" rel="noopener"
+              class="inline-flex items-center text-dark font-medium hover:text-gray-900 transition-custom">
+              查看详情 <i class="fa fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- 联系区域 -->
+  <div class="container mx-auto px-4 py-16 max-w-6xl" id="contact">
+    <!-- 联系区域标题 -->
+    <div class="text-center mb-12 fade-in visible" style="animation-delay: 0.1s;">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">联系我</h2>
       <div class="w-20 h-1 bg-gray-800 mx-auto"></div>
     </div>
 
-    <div class="flex flex-col md:flex-row items-center gap-12">
-      <!-- 照片 -->
-      <div class="md:w-1/2 fade-in visible">
-        <img src="/MyWeb/qoqddsp53ozl3b3veqinuz8ci9exqw4.jpg" alt="个人照片" class="rounded-xl shadow-xl w-full max-w-lg mx-auto transform hover:scale-[1.02] transition-custom">
+    <!-- 联系内容区域 -->
+    <div class="flex flex-col lg:flex-row gap-8">
+      <!-- 联系方式卡片 -->
+      <div class="lg:w-1/3 fade-in visible" style="animation-delay: 0.2s;">
+        <div class="bg-gray-100 p-8 rounded-xl shadow-lg h-full hover:shadow-xl transition-custom">
+          <h3 class="text-xl font-semibold mb-6 text-gray-900">联系方式</h3>
+
+          <div class="space-y-6">
+            <!-- 邮箱 -->
+            <div class="flex items-start">
+              <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0">
+                <i class="fa fa-envelope text-gray-800"></i>
+              </div>
+              <div>
+                <h4 class="font-medium mb-1 text-gray-900">邮箱</h4>
+                <p class="text-gray-700">znm2500@163.com</p>
+              </div>
+            </div>
+
+            <!-- QQ联系方式 -->
+            <div class="flex items-start">
+              <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0">
+                <i class="fa fa-qq text-gray-800"></i>
+              </div>
+              <div>
+                <h4 class="font-medium mb-1 text-gray-900">QQ</h4>
+                <p class="text-gray-700">3487663768</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 社交媒体 -->
+          <div class="mt-10">
+            <h4 class="font-medium mb-4 text-gray-900">关注我</h4>
+            <div class="flex space-x-4">
+              <a href="https://github.com/znm2500" target="_blank" rel="noopener"
+                class="w-10 h-10 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded-full flex items-center justify-center transition-custom"
+                title="GitHub">
+                <i class="fa fa-github"></i>
+              </a>
+              <a href="https://space.bilibili.com/405694829?spm_id_from=333.1007.0.0" target="_blank" rel="noopener"
+                class="w-10 h-10 bg-gray-200 hover:bg-gray-300 rounded-full flex items-center justify-center transition-custom"
+                title="Bilibili">
+                <img src="/MyWeb/黑.png" alt="Bilibili图标" class="w-5 h-5 object-contain">
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <div class="md:w-1/2 fade-in visible">
-        <h3 class="text-2xl font-semibold mb-4 text-gray-900">你好，我是早泥玛</h3>
-        <p class="text-gray-700 mb-6 leading-relaxed">头像来自于《公主连结Re:Dive》中的角色莉玛（尽管本人已经很久没有接触这个圈子了）名字是因为自己之前的头像是羊驼，于是把草改成了早。</p>
-        <p class="text-gray-700 mb-6 leading-relaxed">本人已在疣体圈摸爬滚打六余年，也因此踏入编程领域。有时会设计工具帮助游戏开发</p>
-        <p class="text-gray-700 mb-8 leading-relaxed">
-          除了编程和设计，我还喜欢在GitHub分享代码和在Bilibili发布技术教程，欢迎关注我的频道。
+      <!-- 联系信息展示区 -->
+      <div class="lg:w-2/3 fade-in flex items-center justify-center visible" style="animation-delay: 0.3s;">
+        <div class="bg-gray-100 p-8 rounded-xl shadow-lg text-center w-full max-w-lg hover:shadow-xl transition-custom">
+          <i class="fa fa-comments text-5xl text-gray-600 mb-6"></i>
+          <h3 class="text-xl font-semibold mb-4 text-gray-900">联系我</h3>
+          <p class="text-gray-700 mb-6">
+            您可以通过上方邮箱或QQ联系我，我会在24小时内回复您的消息
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="mailto:znm2500@163.com"
+              class="inline-flex items-center bg-gray-800 hover:bg-gray-900 text-white font-medium px-6 py-3 rounded-lg shadow hover:shadow-md transform hover:-translate-y-1 transition-custom">
+              <i class="fa fa-paper-plane mr-2"></i>发送邮件
+            </a>
+            <a href="https://qm.qq.com/q/yKqA4mzGBq"
+              class="inline-flex items-center bg-gray-800 hover:bg-gray-900 text-white font-medium px-6 py-3 rounded-lg shadow hover:shadow-md transform hover:-translate-y-1 transition-custom">
+              <i class="fa fa-qq mr-2"></i>QQ交谈
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 页脚 -->
+  <footer class="bg-dark text-gray-300 py-10">
+    <div class="container mx-auto px-4">
+      <div class="text-center">
+        <div class="text-2xl font-bold mb-4 flex items-center justify-center">
+          <span class="mr-2"><i class="fa fa-user-circle-o"></i></span>
+          <span>早泥玛的主页</span>
+        </div>
+
+        <p class="text-gray-400 mb-6 max-w-md mx-auto">
+          致力于研发简单易用的应用程序，欢迎在GitHub和Bilibili关注我
         </p>
-
-        <!-- 链接和按钮 -->
-        <div class="flex flex-wrap gap-4">
-          <a href="#contact" class="inline-flex items-center text-gray-800 hover:text-gray-900 font-medium transition-custom">
-            <span>联系我</span>
-            <i class="fa fa-arrow-right ml-2"></i>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 作品展示部分 -->
-<section id="projects" class="py-20 bg-light">
-  <div class="container mx-auto px-6">
-    <div class="text-center mb-16 fade-in visible">
-      <h2 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-dark mb-4">我的作品</h2>
-      <div class="w-20 h-1 bg-dark mx-auto"></div>
-      <p class="mt-6 text-gray-600 max-w-2xl mx-auto">精选的一些项目作品，展示我的技能和创造力</p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      <!-- 作品1 -->
-      <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-xl transition-custom fade-in visible">
-        <div class="h-60 overflow-hidden">
-          <img src="/MyWeb/7e4f69e2ac9f7a48a9da77968b674ddabf975624.jpg" alt="作品展示图1" class="w-full h-full object-cover transition-custom hover:scale-105">
-        </div>
-        <div class="p-6">
-          <h3 class="text-xl font-semibold mb-2">UNDERTALE Engine Ultra</h3>
-          <p class="text-gray-600 mb-4">基于GameMaker Studio开发的模板UNDERTALE Engine，功能强大完善，助于新手快速开发出优质游戏</p>
-          <a href="https://github.com/znm2500/Undertale-Engine-Ultra" target="_blank" rel="noopener" class="inline-flex items-center text-dark font-medium hover:text-gray-900 transition-custom">
-            查看详情 <i class="fa fa-arrow-right ml-2"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- 作品2 -->
-      <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-xl transition-custom fade-in visible">
-        <div class="h-60 overflow-hidden">
-          <img src="/MyWeb/bb6891a377144e1aa8df510896adefa9.webp" alt="作品展示图2" class="w-full h-full object-cover transition-custom hover:scale-105">
-        </div>
-        <div class="p-6">
-          <h3 class="text-xl font-semibold mb-2">学生积分管理系统</h3>
-          <p class="text-gray-600 mb-4">使用WPF框架，简单地进行学生积分的批量修改与整理</p>
-          <a href="https://github.com/znm2500/Students-Score-System" target="_blank" rel="noopener" class="inline-flex items-center text-dark font-medium hover:text-gray-900 transition-custom">
-            查看详情 <i class="fa fa-arrow-right ml-2"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- 作品3 -->
-      <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-xl transition-custom fade-in visible">
-        <div class="h-60 overflow-hidden">
-          <img src="/MyWeb/52213c91a5d443a0af1af7430b4b9325~tplv-a9rns2rl98-image.jpg" alt="作品展示图3" class="w-full h-full object-cover transition-custom hover:scale-105">
-        </div>
-        <div class="p-6">
-          <h3 class="text-xl font-semibold mb-2">Aspose For Java破解</h3>
-          <p class="text-gray-600 mb-4">一款强大的Java API，解除水印限制，方便快捷批量修改文档</p>
-          <a href="https://github.com/znm2500/Aspose_Crack" target="_blank" rel="noopener" class="inline-flex items-center text-dark font-medium hover:text-gray-900 transition-custom">
-            查看详情 <i class="fa fa-arrow-right ml-2"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- 新增作品4 -->
-      <div class="bg-white rounded-xl overflow-hidden shadow hover:shadow-xl transition-custom fade-in visible">
-        <div class="h-60 overflow-hidden">
-          <img src="/MyWeb/ad32a4e50543d81a575d71077ef5ca5934f800e1.jpg" alt="作品展示图4" class="w-full h-full object-cover transition-custom hover:scale-105">
-        </div>
-        <div class="p-6">
-          <h3 class="text-xl font-semibold mb-2">ShaderToy To GameMaker</h3>
-          <p class="text-gray-600 mb-4">只需将Shader代码导入软件即可一键生成包导入GameMaker</p>
-          <a href="https://znm2500.github.io/Shadertoy-To-GameMaker/" target="_blank" rel="noopener" class="inline-flex items-center text-dark font-medium hover:text-gray-900 transition-custom">
-            查看详情 <i class="fa fa-arrow-right ml-2"></i>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 联系区域 -->
-<div class="container mx-auto px-4 py-16 max-w-6xl" id="contact">
-  <!-- 联系区域标题 -->
-  <div class="text-center mb-12 fade-in visible" style="animation-delay: 0.1s;">
-    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">联系我</h2>
-    <div class="w-20 h-1 bg-gray-800 mx-auto"></div>
-  </div>
-
-  <!-- 联系内容区域 -->
-  <div class="flex flex-col lg:flex-row gap-8">
-    <!-- 联系方式卡片 -->
-    <div class="lg:w-1/3 fade-in visible" style="animation-delay: 0.2s;">
-      <div class="bg-gray-100 p-8 rounded-xl shadow-lg h-full hover:shadow-xl transition-custom">
-        <h3 class="text-xl font-semibold mb-6 text-gray-900">联系方式</h3>
-
-        <div class="space-y-6">
-          <!-- 邮箱 -->
-          <div class="flex items-start">
-            <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0">
-              <i class="fa fa-envelope text-gray-800"></i>
-            </div>
-            <div>
-              <h4 class="font-medium mb-1 text-gray-900">邮箱</h4>
-              <p class="text-gray-700">znm2500@163.com</p>
-            </div>
-          </div>
-
-          <!-- QQ联系方式 -->
-          <div class="flex items-start">
-            <div class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center mr-4 mt-1 flex-shrink-0">
-              <i class="fa fa-qq text-gray-800"></i>
-            </div>
-            <div>
-              <h4 class="font-medium mb-1 text-gray-900">QQ</h4>
-              <p class="text-gray-700">3487663768</p>
-            </div>
-          </div>
-        </div>
 
         <!-- 社交媒体 -->
-        <div class="mt-10">
-          <h4 class="font-medium mb-4 text-gray-900">关注我</h4>
-          <div class="flex space-x-4">
-            <a href="https://github.com/znm2500" target="_blank" rel="noopener" class="w-10 h-10 bg-gray-200 hover:bg-gray-300 text-gray-800 rounded-full flex items-center justify-center transition-custom" title="GitHub">
-              <i class="fa fa-github"></i>
-            </a>
-            <a href="https://space.bilibili.com/405694829?spm_id_from=333.1007.0.0" target="_blank" rel="noopener" class="w-10 h-10 bg-gray-200 hover:bg-gray-300 rounded-full flex items-center justify-center transition-custom" title="Bilibili">
-              <img src="/MyWeb/黑.png" alt="Bilibili图标" class="w-5 h-5 object-contain">
-            </a>
-          </div>
+        <div class="flex justify-center space-x-6 mb-8">
+          <a href="https://github.com/znm2500" target="_blank" rel="noopener"
+            class="text-gray-400 hover:text-white transition-custom" title="GitHub">
+            <i class="fa fa-github"></i>
+          </a>
+          <a href="https://space.bilibili.com/405694829?spm_id_from=333.1007.0.0" target="_blank" rel="noopener"
+            class="text-gray-400 hover:text-white transition-custom flex items-center justify-center" title="Bilibili">
+            <img src="/MyWeb/白.png" alt="Bilibili图标" class="object-contain bilibili-icon-img1" width="80%" height="80%">
+          </a>
+        </div>
+
+        <!-- 版权信息 -->
+        <div class="text-gray-500 text-sm">
+          © 2025 个人网站. 保留所有权利.
         </div>
       </div>
     </div>
+  </footer>
 
-    <!-- 联系信息展示区 -->
-    <div class="lg:w-2/3 fade-in flex items-center justify-center visible" style="animation-delay: 0.3s;">
-      <div class="bg-gray-100 p-8 rounded-xl shadow-lg text-center w-full max-w-lg hover:shadow-xl transition-custom">
-        <i class="fa fa-comments text-5xl text-gray-600 mb-6"></i>
-        <h3 class="text-xl font-semibold mb-4 text-gray-900">联系我</h3>
-        <p class="text-gray-700 mb-6">
-          您可以通过上方邮箱或QQ联系我，我会在24小时内回复您的消息
-        </p>
-        <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="mailto:znm2500@163.com" class="inline-flex items-center bg-gray-800 hover:bg-gray-900 text-white font-medium px-6 py-3 rounded-lg shadow hover:shadow-md transform hover:-translate-y-1 transition-custom">
-            <i class="fa fa-paper-plane mr-2"></i>发送邮件
-          </a>
-          <a href="https://qm.qq.com/q/yKqA4mzGBq" class="inline-flex items-center bg-gray-800 hover:bg-gray-900 text-white font-medium px-6 py-3 rounded-lg shadow hover:shadow-md transform hover:-translate-y-1 transition-custom">
-            <i class="fa fa-qq mr-2"></i>QQ交谈
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
+  <!-- 返回顶部按钮 -->
+  <button id="back-to-top"
+    class="fixed bottom-8 right-8 bg-gray-800 hover:bg-gray-900 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center transform transition-all duration-300 z-50 translate-y-0 opacity-100">
+    <i class="fa fa-chevron-up"></i>
+  </button>
 
-<!-- 页脚 -->
-<footer class="bg-dark text-gray-300 py-10">
-  <div class="container mx-auto px-4">
-    <div class="text-center">
-      <div class="text-2xl font-bold mb-4 flex items-center justify-center">
-        <span class="mr-2"><i class="fa fa-user-circle-o"></i></span>
-        <span>早泥玛的主页</span>
-      </div>
+  <!-- 引入粒子效果库 -->
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
 
-      <p class="text-gray-400 mb-6 max-w-md mx-auto">
-        致力于研发简单易用的应用程序，欢迎在GitHub和Bilibili关注我
-      </p>
-
-      <!-- 社交媒体 -->
-      <div class="flex justify-center space-x-6 mb-8">
-        <a href="https://github.com/znm2500" target="_blank" rel="noopener" class="text-gray-400 hover:text-white transition-custom" title="GitHub">
-          <i class="fa fa-github"></i>
-        </a>
-        <a href="https://space.bilibili.com/405694829?spm_id_from=333.1007.0.0" target="_blank" rel="noopener" class="text-gray-400 hover:text-white transition-custom flex items-center justify-center" title="Bilibili">
-          <img src="/MyWeb/白.png" alt="Bilibili图标" class="object-contain bilibili-icon-img1" width="80%" height="80%">
-        </a>
-      </div>
-
-      <!-- 版权信息 -->
-      <div class="text-gray-500 text-sm">
-        © 2025 个人网站. 保留所有权利.
-      </div>
-    </div>
-  </div>
-</footer>
-
-<!-- 返回顶部按钮 -->
-<button id="back-to-top" class="fixed bottom-8 right-8 bg-gray-800 hover:bg-gray-900 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center transform transition-all duration-300 z-50 translate-y-0 opacity-100">
-  <i class="fa fa-chevron-up"></i>
-</button>
-
-<!-- 引入粒子效果库 -->
-<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-
-<!-- JavaScript -->
-<script>
-  // 粒子背景初始化
-  document.addEventListener('DOMContentLoaded', function() {
-    if (typeof particlesJS !== 'undefined') {
-      particlesJS('particles-js', {
-        particles: {
-          number: { value: 80, density: { enable: true, value_area: 800 } },
-          color: { value: "#ffffff" },
-          shape: { type: "circle" },
-          opacity: {
-            value: 0.5,
-            random: true,
-            anim: { enable: true, speed: 1, opacity_min: 0.1, sync: false }
+  <!-- JavaScript -->
+  <script>
+    // 粒子背景初始化
+    document.addEventListener('DOMContentLoaded', function () {
+      if (typeof particlesJS !== 'undefined') {
+        particlesJS('particles-js', {
+          particles: {
+            number: { value: 80, density: { enable: true, value_area: 800 } },
+            color: { value: "#ffffff" },
+            shape: { type: "circle" },
+            opacity: {
+              value: 0.5,
+              random: true,
+              anim: { enable: true, speed: 1, opacity_min: 0.1, sync: false }
+            },
+            size: {
+              value: 3,
+              random: true,
+              anim: { enable: true, speed: 2, size_min: 0.3, sync: false }
+            },
+            line_linked: {
+              enable: true,
+              distance: 150,
+              color: "#ffffff",
+              opacity: 0.4,
+              width: 1
+            },
+            move: {
+              enable: true,
+              speed: 1,
+              direction: "none",
+              random: true,
+              straight: false,
+              out_mode: "out",
+              bounce: false,
+              attract: { enable: false, rotateX: 600, rotateY: 1200 }
+            }
           },
-          size: {
-            value: 3,
-            random: true,
-            anim: { enable: true, speed: 2, size_min: 0.3, sync: false }
+          interactivity: {
+            detect_on: "canvas",
+            events: {
+              onhover: { enable: true, mode: "grab" },
+              onclick: { enable: true, mode: "push" },
+              resize: true
+            },
+            modes: {
+              grab: { distance: 140, line_linked: { opacity: 1 } },
+              push: { particles_nb: 4 }
+            }
           },
-          line_linked: {
-            enable: true,
-            distance: 150,
-            color: "#ffffff",
-            opacity: 0.4,
-            width: 1
-          },
-          move: {
-            enable: true,
-            speed: 1,
-            direction: "none",
-            random: true,
-            straight: false,
-            out_mode: "out",
-            bounce: false,
-            attract: { enable: false, rotateX: 600, rotateY: 1200 }
-          }
-        },
-        interactivity: {
-          detect_on: "canvas",
-          events: {
-            onhover: { enable: true, mode: "grab" },
-            onclick: { enable: true, mode: "push" },
-            resize: true
-          },
-          modes: {
-            grab: { distance: 140, line_linked: { opacity: 1 } },
-            push: { particles_nb: 4 }
-          }
-        },
-        retina_detect: true
-      });
-    }
-  });
-
-  // 导航栏滚动效果
-  const navbar = document.getElementById('navbar');
-  const backToTop = document.getElementById('back-to-top');
-
-  window.addEventListener('scroll', function() {
-    if (window.scrollY > 100) {
-      navbar.classList.add('bg-dark', 'shadow-md');
-      navbar.classList.remove('bg-transparent');
-      backToTop.classList.remove('translate-y-20', 'opacity-0');
-      backToTop.classList.add('translate-y-0', 'opacity-100');
-    } else {
-      navbar.classList.remove('bg-dark', 'shadow-md');
-      navbar.classList.add('bg-transparent');
-      backToTop.classList.add('translate-y-20', 'opacity-0');
-      backToTop.classList.remove('translate-y-0', 'opacity-100');
-    }
-
-    // 滚动动画
-    const fadeElements = document.querySelectorAll('.fade-in');
-    fadeElements.forEach(element => {
-      const elementTop = element.getBoundingClientRect().top;
-      const elementVisible = 150;
-      if (elementTop < window.innerHeight - elementVisible) {
-        element.classList.add('visible');
+          retina_detect: true
+        });
       }
     });
-  });
 
-  // 移动端菜单切换
-  const menuToggle = document.getElementById('menu-toggle');
-  const mobileMenu = document.getElementById('mobile-menu');
+    // 导航栏滚动效果
+    const navbar = document.getElementById('navbar');
+    const backToTop = document.getElementById('back-to-top');
 
-  menuToggle.addEventListener('click', function() {
-    mobileMenu.classList.toggle('hidden');
-    if (mobileMenu.classList.contains('hidden')) {
-      menuToggle.innerHTML = '<i class="fa fa-bars"></i>';
-    } else {
-      menuToggle.innerHTML = '<i class="fa fa-times"></i>';
-    }
-  });
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 100) {
+        navbar.classList.add('bg-dark', 'shadow-md');
+        navbar.classList.remove('bg-transparent');
+        backToTop.classList.remove('translate-y-20', 'opacity-0');
+        backToTop.classList.add('translate-y-0', 'opacity-100');
+      } else {
+        navbar.classList.remove('bg-dark', 'shadow-md');
+        navbar.classList.add('bg-transparent');
+        backToTop.classList.add('translate-y-20', 'opacity-0');
+        backToTop.classList.remove('translate-y-0', 'opacity-100');
+      }
 
-  // 点击导航链接关闭移动端菜单
-  const mobileLinks = mobileMenu.querySelectorAll('a');
-  mobileLinks.forEach(link => {
-    link.addEventListener('click', function() {
-      mobileMenu.classList.add('hidden');
-      menuToggle.innerHTML = '<i class="fa fa-bars"></i>';
+      // 滚动动画
+      const fadeElements = document.querySelectorAll('.fade-in');
+      fadeElements.forEach(element => {
+        const elementTop = element.getBoundingClientRect().top;
+        const elementVisible = 150;
+        if (elementTop < window.innerHeight - elementVisible) {
+          element.classList.add('visible');
+        }
+      });
     });
-  });
 
-  // 返回顶部按钮
-  backToTop.addEventListener('click', function() {
-    window.scrollTo({
-      top: 0,
-      behavior: 'smooth'
+    // 移动端菜单切换
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuToggle.addEventListener('click', function () {
+      mobileMenu.classList.toggle('hidden');
+      if (mobileMenu.classList.contains('hidden')) {
+        menuToggle.innerHTML = '<i class="fa fa-bars"></i>';
+      } else {
+        menuToggle.innerHTML = '<i class="fa fa-times"></i>';
+      }
     });
-  });
 
-  // 页面加载时触发一次滚动事件，以显示初始可见的元素
-  window.addEventListener('load', function() {
-    window.dispatchEvent(new Event('scroll'));
-  });
-</script>
+    // 点击导航链接关闭移动端菜单
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', function () {
+        mobileMenu.classList.add('hidden');
+        menuToggle.innerHTML = '<i class="fa fa-bars"></i>';
+      });
+    });
+
+    // 返回顶部按钮
+    backToTop.addEventListener('click', function () {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    // 页面加载时触发一次滚动事件，以显示初始可见的元素
+    window.addEventListener('load', function () {
+      window.dispatchEvent(new Event('scroll'));
+    });
+  </script>
 </body>
+
 </html>
